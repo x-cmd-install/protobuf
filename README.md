@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 72,215 · **Forks**: 16,369 · **Open issues**: 6,995 · **Contributors**: 1,266
+- **Stars**: 72,215 · **Forks**: 16,378 · **Open issues**: 6,997 · **Contributors**: 1,266
 
 ## Totals (cumulative)
 
-- **Releases**: 224 · **Merged PRs**: 10641 · **Open PRs**: 196 · **Closed issues**: 6839 · **Open issues**: 156 · **Commits**: 24966
+- **Releases**: 224 · **Merged PRs**: 10641 · **Open PRs**: 201 · **Closed issues**: 6839 · **Open issues**: 158 · **Commits**: 24966
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 2 | 266 | 66 | 9 | 17 | 291 |
-| last60d | 2026-10-04 | 3 | 552 | 106 | 20 | 37 | 681 |
-| 90d | 2026-09-04 | 4 | 793 | 146 | 33 | 45 | 952 |
-| last180d | 2026-06-06 | 9 | 1385 | 182 | 76 | 65 | 1635 |
-| 360d | 2025-12-08 | 23 | 2302 | 195 | 188 | 79 | 2773 |
-| last720d | 2024-12-13 | 48 | 4115 | 196 | 536 | 100 | 5276 |
+| 30d | 2026-11-04 | 2 | 252 | 64 | 9 | 19 | 291 |
+| last60d | 2026-10-05 | 3 | 540 | 112 | 20 | 38 | 681 |
+| 90d | 2026-09-05 | 4 | 793 | 151 | 33 | 47 | 952 |
+| last180d | 2026-06-07 | 9 | 1385 | 187 | 76 | 67 | 1635 |
+| 360d | 2025-12-09 | 23 | 2292 | 200 | 186 | 80 | 2773 |
+| last720d | 2024-12-14 | 48 | 4114 | 201 | 536 | 102 | 5261 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for protobuf lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:21:40Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:49:08Z._
