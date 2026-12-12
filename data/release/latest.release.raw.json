@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7693516,
       "digest": "sha256:d1d9b86d029c772cf8260a504fca9b258edd0df50cef9a0bdf354b265539d44b",
-      "download_count": 2943,
+      "download_count": 3773,
       "created_at": "2026-12-09T15:32:51Z",
       "updated_at": "2026-12-09T15:32:52Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.bazel.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 11118,
       "digest": "sha256:b81814c4294d8afe5bc0d93d4ee84bc85b9f87faf8abde0c5b89ca7889009b3b",
-      "download_count": 32,
+      "download_count": 35,
       "created_at": "2026-12-09T15:32:51Z",
       "updated_at": "2026-12-09T15:32:52Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.bazel.tar.gz.intoto.jsonl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7686705,
       "digest": "sha256:d754516f16e6b7ebe8a7bb7584e58660732cfff9e26a06d559153d72ed52467d",
-      "download_count": 356,
+      "download_count": 500,
       "created_at": "2026-12-09T15:21:08Z",
       "updated_at": "2026-12-09T15:21:09Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9869686,
       "digest": "sha256:8d4bc3e917d6a11ffe29a59d6e36a25d1b85326efa6006c64181c4bb89005fd5",
-      "download_count": 153,
+      "download_count": 169,
       "created_at": "2026-12-09T15:21:08Z",
       "updated_at": "2026-12-09T15:21:09Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3767415,
       "digest": "sha256:65c266336ad9eaa4ba9eea385ba33f226286dedb04f299bc428f359bafa78460",
-      "download_count": 1908,
+      "download_count": 2998,
       "created_at": "2026-12-09T15:21:08Z",
       "updated_at": "2026-12-09T15:21:09Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-aarch_64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4157056,
       "digest": "sha256:8a6739dd9f8fff4bb7d246e7df883627b64956704c4327a8ab9ffaca30570708",
-      "download_count": 58,
+      "download_count": 68,
       "created_at": "2026-12-09T15:21:08Z",
       "updated_at": "2026-12-09T15:21:09Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-ppcle_64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4864369,
       "digest": "sha256:781a146bf3a45e28c91133e0c7af4ffcfe3967d31180ada4e19dd51f2c633b00",
-      "download_count": 61,
+      "download_count": 70,
       "created_at": "2026-12-09T15:21:08Z",
       "updated_at": "2026-12-09T15:21:09Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-s390_64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4133449,
       "digest": "sha256:5af96a8f32acdb50d1a77c8978694a88e7850621dd0b0f9236967a3d2038dfd0",
-      "download_count": 27,
+      "download_count": 30,
       "created_at": "2026-12-09T15:21:09Z",
       "updated_at": "2026-12-09T15:21:10Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_32.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3821601,
       "digest": "sha256:afa8f4004b4c8f446c03359258f6819d57bf061e6a92d5d52b42949a28c6ba88",
-      "download_count": 18942,
+      "download_count": 25595,
       "created_at": "2026-12-09T15:21:09Z",
       "updated_at": "2026-12-09T15:21:10Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-linux-x86_64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2732712,
       "digest": "sha256:72926acc267c6da43ae81b8d1ba099c700a6a453d517e44ee12980f05cd59be5",
-      "download_count": 1201,
+      "download_count": 1504,
       "created_at": "2026-12-09T15:21:09Z",
       "updated_at": "2026-12-09T15:21:10Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-aarch_64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5563204,
       "digest": "sha256:98cdf5b2aabb6f02648b21e2940faca114997da183c758411000654990d60fce",
-      "download_count": 118,
+      "download_count": 132,
       "created_at": "2026-12-09T15:21:09Z",
       "updated_at": "2026-12-09T15:21:10Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-universal_binary.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 2883389,
       "digest": "sha256:2ae4e1a0ca71e5739b744671869cce9fde774191d49da2fe88a945c2f8429cea",
-      "download_count": 165,
+      "download_count": 208,
       "created_at": "2026-12-09T15:21:10Z",
       "updated_at": "2026-12-09T15:21:10Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-osx-x86_64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 3782406,
       "digest": "sha256:64001ae7d7ab23245e11e6583528328704ed6644e6cee47024233ce628ce2b61",
-      "download_count": 60,
+      "download_count": 73,
       "created_at": "2026-12-09T15:21:10Z",
       "updated_at": "2026-12-09T15:21:11Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win32.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 3696491,
       "digest": "sha256:52c6d9c7e3172f1b4fdd4fe4701f6f743acd95a0cb8cbc8d780cf540ce98ec54",
-      "download_count": 1775,
+      "download_count": 2424,
       "created_at": "2026-12-09T15:21:10Z",
       "updated_at": "2026-12-09T15:21:11Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protoc-37.0-win64.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 2426,
       "digest": "sha256:1ee8ffcc891f1b1901d470e002e90458d33652e9d56c74095f9f91d42fa330f4",
-      "download_count": 20,
+      "download_count": 25,
       "created_at": "2026-12-09T15:21:10Z",
       "updated_at": "2026-12-09T15:21:10Z",
       "browser_download_url": "https://github.com/protocolbuffers/protobuf/releases/download/v37.0/tool_integrity.bzl"
