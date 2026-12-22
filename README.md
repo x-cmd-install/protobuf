@@ -14,15 +14,15 @@ x install protobuf
 
 ## Code insight
 
-Total: **1,158,448** lines of code across **1888** files in the top 5 languages.
+Total: **1,160,309** lines of code across **1888** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 287,345 | 27,063 | 37,821 | 583 |
+| Cpp | 287,908 | 27,122 | 37,890 | 583 |
 | Java | 265,237 | 82,803 | 37,242 | 294 |
 | CSharp | 162,405 | 17,298 | 14,051 | 224 |
-| CHeader | 154,021 | 42,164 | 26,390 | 644 |
-| C | 78,266 | 12,671 | 11,724 | 143 |
+| CHeader | 154,307 | 42,222 | 26,438 | 644 |
+| C | 78,278 | 12,672 | 11,722 | 143 |
 
 ## OpenSSF Scorecard
 
@@ -31,8 +31,8 @@ Overall score: **7.2 / 10**
 Lowest-scoring checks:
 
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v37.1` (2026-12-18)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 72,252 · **Forks**: 16,403 · **Open issues**: 7,005 · **Contributors**: 1,273
+- **Stars**: 72,258 · **Forks**: 16,405 · **Open issues**: 7,005 · **Contributors**: 1,272
 
 ## Totals (cumulative)
 
-- **Releases**: 227 · **Merged PRs**: 10850 · **Open PRs**: 281 · **Closed issues**: 6859 · **Open issues**: 146 · **Commits**: 25298
+- **Releases**: 227 · **Merged PRs**: 10877 · **Open PRs**: 273 · **Closed issues**: 6859 · **Open issues**: 146 · **Commits**: 25326
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 237 | 138 | 9 | 12 | 318 |
-| last60d | 2026-10-22 | 5 | 587 | 190 | 23 | 27 | 737 |
-| 90d | 2026-09-22 | 6 | 883 | 218 | 31 | 40 | 1130 |
-| last180d | 2026-06-24 | 11 | 1489 | 271 | 89 | 55 | 1822 |
-| 360d | 2025-12-26 | 26 | 2431 | 280 | 194 | 68 | 2999 |
-| last720d | 2024-12-31 | 50 | 4260 | 281 | 537 | 90 | 5508 |
+| 30d | 2026-11-22 | 3 | 262 | 130 | 9 | 12 | 346 |
+| last60d | 2026-10-23 | 5 | 605 | 182 | 22 | 27 | 765 |
+| 90d | 2026-09-23 | 6 | 899 | 208 | 31 | 39 | 1158 |
+| last180d | 2026-06-25 | 11 | 1508 | 263 | 89 | 55 | 1850 |
+| 360d | 2025-12-27 | 26 | 2457 | 272 | 193 | 68 | 3027 |
+| last720d | 2025-01-01 | 50 | 4287 | 273 | 537 | 90 | 5536 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for protobuf lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:26:54Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:11:27Z._
