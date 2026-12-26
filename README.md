@@ -14,15 +14,15 @@ x install protobuf
 
 ## Code insight
 
-Total: **1,163,903** lines of code across **1894** files in the top 5 languages.
+Total: **1,164,376** lines of code across **1894** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 289,294 | 27,207 | 38,024 | 586 |
+| Cpp | 289,629 | 27,210 | 38,050 | 586 |
 | Java | 265,237 | 82,803 | 37,242 | 294 |
 | CSharp | 162,439 | 17,298 | 14,057 | 224 |
-| CHeader | 154,821 | 42,404 | 26,521 | 646 |
-| C | 78,487 | 12,707 | 11,748 | 144 |
+| CHeader | 154,860 | 42,427 | 26,526 | 646 |
+| C | 78,586 | 12,707 | 11,760 | 144 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v37.1` (2026-12-18)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 72,262 · **Forks**: 16,401 · **Open issues**: 7,009 · **Contributors**: 1,273
+- **Stars**: 72,263 · **Forks**: 16,401 · **Open issues**: 7,010 · **Contributors**: 1,273
 
 ## Totals (cumulative)
 
-- **Releases**: 227 · **Merged PRs**: 10923 · **Open PRs**: 279 · **Closed issues**: 6863 · **Open issues**: 146 · **Commits**: 25372
+- **Releases**: 227 · **Merged PRs**: 10926 · **Open PRs**: 276 · **Closed issues**: 6863 · **Open issues**: 147 · **Commits**: 25376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 282 | 128 | 10 | 15 | 392 |
-| last60d | 2026-10-26 | 5 | 627 | 187 | 23 | 27 | 811 |
-| 90d | 2026-09-26 | 6 | 926 | 211 | 33 | 40 | 1204 |
-| last180d | 2026-06-28 | 11 | 1548 | 267 | 91 | 55 | 1896 |
-| 360d | 2025-12-30 | 26 | 2493 | 278 | 191 | 68 | 3073 |
-| last720d | 2025-01-04 | 50 | 4317 | 279 | 539 | 90 | 5575 |
+| 30d | 2026-11-26 | 3 | 285 | 125 | 10 | 10 | 396 |
+| last60d | 2026-10-27 | 5 | 612 | 182 | 23 | 28 | 815 |
+| 90d | 2026-09-27 | 6 | 926 | 208 | 33 | 41 | 1208 |
+| last180d | 2026-06-29 | 11 | 1548 | 264 | 90 | 55 | 1900 |
+| 360d | 2025-12-31 | 26 | 2494 | 275 | 191 | 69 | 3077 |
+| last720d | 2025-01-05 | 50 | 4320 | 276 | 539 | 91 | 5577 |
 
 ## Release assets
 
@@ -85,25 +85,6 @@ Lowest-scoring checks:
 | [protoc-37.1-win64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-win64.zip) | 3.5 MiB | `native/win/x64` |
 | [tool_integrity.bzl](https://github.com/protocolbuffers/protobuf/releases/download/v37.1/tool_integrity.bzl) | 2.4 KiB | `other` |
 
-## Distribution status
-
-Reported by **473** distros on [repology.org](https://repology.org/project/protobuf). **32** are ✅ on the latest upstream release, **321** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `21.12` | ⚠️ outdated |
-| Debian 14 | `21.12` | ⚠️ outdated |
-| Debian 13 | `21.12` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `21.12` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `21.12` | ⚠️ outdated |
-| Arch | `37.1` | ✅ latest |
-| Homebrew | `37.1` | ✅ latest |
-| Fedora rawhide | `33.5` | ⚠️ outdated |
-| Nix unstable | `34.2` | 🪦 legacy |
-| Void | `36.2` | ⚠️ outdated |
-| Alpine edge | `31.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `36.2` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for protobuf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `protobuf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +94,4 @@ Install metadata for protobuf lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:05:17Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:40:13Z._
