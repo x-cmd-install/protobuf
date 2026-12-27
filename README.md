@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 72,263 · **Forks**: 16,401 · **Open issues**: 7,010 · **Contributors**: 1,273
+- **Stars**: 72,264 · **Forks**: 16,400 · **Open issues**: 7,010 · **Contributors**: 1,273
 
 ## Totals (cumulative)
 
-- **Releases**: 227 · **Merged PRs**: 10926 · **Open PRs**: 276 · **Closed issues**: 6863 · **Open issues**: 147 · **Commits**: 25376
+- **Releases**: 227 · **Merged PRs**: 10926 · **Open PRs**: 288 · **Closed issues**: 6863 · **Open issues**: 147 · **Commits**: 25376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 285 | 125 | 10 | 10 | 396 |
-| last60d | 2026-10-27 | 5 | 612 | 182 | 23 | 28 | 815 |
-| 90d | 2026-09-27 | 6 | 926 | 208 | 33 | 41 | 1208 |
-| last180d | 2026-06-29 | 11 | 1548 | 264 | 90 | 55 | 1900 |
-| 360d | 2025-12-31 | 26 | 2494 | 275 | 191 | 69 | 3077 |
-| last720d | 2025-01-05 | 50 | 4320 | 276 | 539 | 91 | 5577 |
+| 30d | 2026-11-27 | 3 | 285 | 131 | 9 | 10 | 313 |
+| last60d | 2026-10-28 | 5 | 603 | 191 | 23 | 28 | 740 |
+| 90d | 2026-09-28 | 6 | 898 | 220 | 33 | 40 | 1105 |
+| last180d | 2026-06-30 | 11 | 1539 | 276 | 89 | 55 | 1868 |
+| 360d | 2026-01-01 | 26 | 2494 | 287 | 190 | 69 | 3043 |
+| last720d | 2025-01-06 | 50 | 4311 | 288 | 539 | 91 | 5577 |
 
 ## Release assets
 
@@ -85,6 +85,25 @@ Lowest-scoring checks:
 | [protoc-37.1-win64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-win64.zip) | 3.5 MiB | `native/win/x64` |
 | [tool_integrity.bzl](https://github.com/protocolbuffers/protobuf/releases/download/v37.1/tool_integrity.bzl) | 2.4 KiB | `other` |
 
+## Distribution status
+
+Reported by **473** distros on [repology.org](https://repology.org/project/protobuf). **32** are ✅ on the latest upstream release, **322** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `21.12` | ⚠️ outdated |
+| Debian 14 | `21.12` | ⚠️ outdated |
+| Debian 13 | `21.12` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `21.12` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.6.1` | 🪦 legacy |
+| Arch | `37.1` | ✅ latest |
+| Homebrew | `21.12` | 🪦 legacy |
+| Fedora rawhide | `19.6` | 🪦 legacy |
+| Nix unstable | `21.12` | 🪦 legacy |
+| Void | `36.2` | ⚠️ outdated |
+| Alpine edge | `31.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `21.12` | 🪦 legacy |
+
 ## Improve this data
 
 Install metadata for protobuf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `protobuf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +113,4 @@ Install metadata for protobuf lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:40:13Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:33:47Z._

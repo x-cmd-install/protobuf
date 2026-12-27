@@ -48,22 +48,22 @@ x install protobuf
 
 ## 流行度
 
-- **Star**: 72,263 · **Fork**: 16,401 · **开放 issue**: 7,010 · **贡献者**: 1,273
+- **Star**: 72,264 · **Fork**: 16,400 · **开放 issue**: 7,010 · **贡献者**: 1,273
 
 ## 累计统计
 
-- **发布数**: 227 · **已合并 PR**: 10926 · **开放 PR**: 276 · **已关闭 issue**: 6863 · **开放 issue**: 147 · **提交数**: 25376
+- **发布数**: 227 · **已合并 PR**: 10926 · **开放 PR**: 288 · **已关闭 issue**: 6863 · **开放 issue**: 147 · **提交数**: 25376
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 285 | 125 | 10 | 10 | 396 |
-| last60d | 2026-10-27 | 5 | 612 | 182 | 23 | 28 | 815 |
-| 90d | 2026-09-27 | 6 | 926 | 208 | 33 | 41 | 1208 |
-| last180d | 2026-06-29 | 11 | 1548 | 264 | 90 | 55 | 1900 |
-| 360d | 2025-12-31 | 26 | 2494 | 275 | 191 | 69 | 3077 |
-| last720d | 2025-01-05 | 50 | 4320 | 276 | 539 | 91 | 5577 |
+| 30d | 2026-11-27 | 3 | 285 | 131 | 9 | 10 | 313 |
+| last60d | 2026-10-28 | 5 | 603 | 191 | 23 | 28 | 740 |
+| 90d | 2026-09-28 | 6 | 898 | 220 | 33 | 40 | 1105 |
+| last180d | 2026-06-30 | 11 | 1539 | 276 | 89 | 55 | 1868 |
+| 360d | 2026-01-01 | 26 | 2494 | 287 | 190 | 69 | 3043 |
+| last720d | 2025-01-06 | 50 | 4311 | 288 | 539 | 91 | 5577 |
 
 ## Release 资产
 
@@ -85,6 +85,25 @@ x install protobuf
 | [protoc-37.1-win64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-win64.zip) | 3.5 MiB | `native/win/x64` |
 | [tool_integrity.bzl](https://github.com/protocolbuffers/protobuf/releases/download/v37.1/tool_integrity.bzl) | 2.4 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/protobuf) 上共有 **473** 个发行版报告此项目。**32** 个 ✅ 已是最新上游版本，**322** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `21.12` | ⚠️ outdated |
+| Debian 14 | `21.12` | ⚠️ outdated |
+| Debian 13 | `21.12` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `21.12` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.6.1` | 🪦 legacy |
+| Arch | `37.1` | ✅ latest |
+| Homebrew | `21.12` | 🪦 legacy |
+| Fedora rawhide | `19.6` | 🪦 legacy |
+| Nix unstable | `21.12` | 🪦 legacy |
+| Void | `36.2` | ⚠️ outdated |
+| Alpine edge | `31.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `21.12` | 🪦 legacy |
+
 ## 改进这些数据
 
 protobuf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `protobuf` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -94,4 +113,4 @@ protobuf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:40:15Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:33:49Z._
