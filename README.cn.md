@@ -14,15 +14,15 @@ x install protobuf
 
 ## 代码洞察
 
-合计: **1,164,376** 行代码（覆盖前 5 种语言、共 **1894** 个文件）。
+合计: **1,164,990** 行代码（覆盖前 5 种语言、共 **1894** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 289,629 | 27,210 | 38,050 | 586 |
-| Java | 265,237 | 82,803 | 37,242 | 294 |
+| Cpp | 289,886 | 27,239 | 38,074 | 586 |
+| Java | 265,242 | 82,805 | 37,242 | 294 |
 | CSharp | 162,439 | 17,298 | 14,057 | 224 |
-| CHeader | 154,860 | 42,427 | 26,526 | 646 |
-| C | 78,586 | 12,707 | 11,760 | 144 |
+| CHeader | 154,893 | 42,441 | 26,529 | 646 |
+| C | 78,664 | 12,720 | 11,760 | 144 |
 
 ## OpenSSF Scorecard 评分
 
@@ -30,7 +30,7 @@ x install protobuf
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -43,27 +43,27 @@ x install protobuf
 ## 发布
 
 - **最新版本**: `v37.1` (2026-12-18)
-- **最近提交**: 2026-12-26
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 15 个
 
 ## 流行度
 
-- **Star**: 72,264 · **Fork**: 16,400 · **开放 issue**: 7,010 · **贡献者**: 1,273
+- **Star**: 72,271 · **Fork**: 16,401 · **开放 issue**: 7,013 · **贡献者**: 1,273
 
 ## 累计统计
 
-- **发布数**: 227 · **已合并 PR**: 10926 · **开放 PR**: 288 · **已关闭 issue**: 6863 · **开放 issue**: 147 · **提交数**: 25376
+- **发布数**: 227 · **已合并 PR**: 10936 · **开放 PR**: 313 · **已关闭 issue**: 6863 · **开放 issue**: 150 · **提交数**: 25385
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 285 | 131 | 9 | 10 | 313 |
-| last60d | 2026-10-28 | 5 | 603 | 191 | 23 | 28 | 740 |
-| 90d | 2026-09-28 | 6 | 898 | 220 | 33 | 40 | 1105 |
-| last180d | 2026-06-30 | 11 | 1539 | 276 | 89 | 55 | 1868 |
-| 360d | 2026-01-01 | 26 | 2494 | 287 | 190 | 69 | 3043 |
-| last720d | 2025-01-06 | 50 | 4311 | 288 | 539 | 91 | 5577 |
+| 30d | 2026-11-29 | 3 | 295 | 153 | 9 | 13 | 322 |
+| last60d | 2026-10-30 | 5 | 599 | 209 | 20 | 30 | 749 |
+| 90d | 2026-09-30 | 6 | 873 | 244 | 32 | 43 | 1114 |
+| last180d | 2026-07-02 | 11 | 1537 | 300 | 89 | 58 | 1877 |
+| 360d | 2026-01-03 | 26 | 2500 | 312 | 189 | 72 | 3052 |
+| last720d | 2025-01-08 | 50 | 4303 | 313 | 537 | 94 | 5548 |
 
 ## Release 资产
 
@@ -85,25 +85,6 @@ x install protobuf
 | [protoc-37.1-win64.zip](https://github.com/protocolbuffers/protobuf/releases/download/v37.1/protoc-37.1-win64.zip) | 3.5 MiB | `native/win/x64` |
 | [tool_integrity.bzl](https://github.com/protocolbuffers/protobuf/releases/download/v37.1/tool_integrity.bzl) | 2.4 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/protobuf) 上共有 **473** 个发行版报告此项目。**32** 个 ✅ 已是最新上游版本，**322** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `21.12` | ⚠️ outdated |
-| Debian 14 | `21.12` | ⚠️ outdated |
-| Debian 13 | `21.12` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `21.12` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.6.1` | 🪦 legacy |
-| Arch | `37.1` | ✅ latest |
-| Homebrew | `21.12` | 🪦 legacy |
-| Fedora rawhide | `19.6` | 🪦 legacy |
-| Nix unstable | `21.12` | 🪦 legacy |
-| Void | `36.2` | ⚠️ outdated |
-| Alpine edge | `31.1` | ⚠️ outdated |
-| openSUSE Tumbleweed | `21.12` | 🪦 legacy |
-
 ## 改进这些数据
 
 protobuf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `protobuf` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -113,4 +94,4 @@ protobuf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:33:49Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:41:10Z._
